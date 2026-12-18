@@ -53,6 +53,14 @@ libcups builds: v2.4.20 (baseline), v2.4.21, 2.4.x at 2f75b79e6 (with the
 | rastertogutenprint 5.3.5 + whole-line patch, any setting | 1 line | identical to unpatched on 2.4.20 | identical to unpatched on 2.4.20 |
 | hpcups, hpcupsfax, hpcdmfax, c2esp, c2espC, rastertobrlaser, rastertoqpdl, raster2dymolm/lw, rastertoepson, rastertohp, rastertolabel, rastertopclx | 1 line | identical | identical |
 
+The patch doesn't apply to the Debian 5.3.4 snapshot that the
+gutenprint-printer-app snap builds (`debian/5.3.4.20220624T01008808d602-4`),
+so `gutenprint/rastertogutenprint-whole-lines-debian-5.3.4.patch` is a port
+(only `row` is signed there). `gutenprint/build-deb.sh` builds that tree with
+and without it; with `Crop`, unpatched 5.3.4 breaks the same way as 5.3.5,
+and patched 5.3.4 is byte-identical to unpatched on 2.4.20 on every libcups
+build (`VARIANTS="deb deb-patched" gutenprint/run.sh`).
+
 Full tables: `work/results.md`, `work/gutenprint-crop.txt`.
 Not covered: `rastertoescpx`, `rastertoptch`, `rastertopwg` (no PPD found);
 hpcups DeskJet/OfficeJet output isn't deterministic run to run.

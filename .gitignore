@@ -2,3 +2,4 @@ work/
 gutenprint/src/
 gutenprint/deb/
 gutenprint/*.tar.xz
+gutenprint/debp/
