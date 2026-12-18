@@ -1,0 +1,58 @@
+# raster-driver-check
+
+Checks whether CUPS raster printer drivers produce the same output with
+different libcups versions, to catch regressions like
+[OpenPrinting/cups#1857](https://github.com/OpenPrinting/cups/issues/1857)
+before users do.
+
+The driver binaries are the distribution's own (Ubuntu 24.04 packages); only
+libcups changes. Each driver filter that calls `cupsRasterReadPixels()` gets
+the same CUPS raster input (the CUPS test page rendered for one of its PPDs)
+once per libcups build via `LD_LIBRARY_PATH`, and the output is compared
+byte for byte with the first (baseline) build.
+
+A probe build of libcups (2.4.20 plus a counter in `_cupsRasterReadPixels()`)
+also records how each driver calls `cupsRasterReadPixels()`: one whole line
+per call, several lines, or partial lines. Drivers that only read one whole
+line per call were never affected by #1857.
+
+## Usage
+
+```sh
+docker build -t raster-driver-check .
+mkdir -p work
+# CUPS source trees to compare, one per /src/cups-<name>
+docker run --rm -v $PWD:/h -v $PWD/work:/work \
+  -v ~/cups-2.4.20:/src/cups-2.4.20:ro -v ~/cups-2.4.21:/src/cups-2.4.21:ro \
+  raster-driver-check /h/build-libs.sh
+python3 probe.patch.py <copy of cups-2.4.20>  # then build it into work/probe (see build-libs.sh)
+docker run --rm -v $PWD:/h -v $PWD/work:/work raster-driver-check \
+  sh -c 'cc -shared -fPIC -o /work/getppd-shim.so /h/getppd-shim.c && /h/check.py'
+```
+
+Results go to `work/results.md` and `work/results.json`.
+
+`getppd-shim.c` is preloaded so filters that ask cupsd for their PPD
+(`epson-escpr-wrapper` calls `cupsGetPPD()`) get `$PPD` instead.
+
+`gutenprint/` builds Gutenprint 5.3.5 from source, unpatched and with the
+`rastertogutenprint` whole-line patch from the #1857 thread, and runs both
+against each libcups build (`gutenprint/build.sh`, `gutenprint/run.sh`; pass
+job options in `OPTS`, e.g. `OPTS=StpiShrinkOutput=Crop`).
+
+## Results (2026-12-18)
+
+libcups builds: v2.4.20 (baseline), v2.4.21, 2.4.x at 2f75b79e6 (with the
+#1857 fix), master at 3005f7a98.
+
+| Driver | Reads per call | 2.4.21 | 2.4.x / master |
+|---|---|---|---|
+| epson-escpr-wrapper (ESC/P-R 1.7.17, 5 models) | multi-line | **broken**: 226 B empty job instead of 308,728 B | identical to 2.4.20 |
+| rastertogutenprint 5.3.4 and 5.3.5, default `StpiShrinkOutput=Shrink` | 1 line | identical | identical |
+| rastertogutenprint 5.3.4 and 5.3.5, `Crop` or `Expand` | partial lines | **broken**: Canon ~8x smaller, Epson ~4x larger | **still broken** |
+| rastertogutenprint 5.3.5 + whole-line patch, any setting | 1 line | identical to unpatched on 2.4.20 | identical to unpatched on 2.4.20 |
+| hpcups, hpcupsfax, hpcdmfax, c2esp, c2espC, rastertobrlaser, rastertoqpdl, raster2dymolm/lw, rastertoepson, rastertohp, rastertolabel, rastertopclx | 1 line | identical | identical |
+
+Full tables: `work/results.md`, `work/gutenprint-crop.txt`.
+Not covered: `rastertoescpx`, `rastertoptch`, `rastertopwg` (no PPD found);
+hpcups DeskJet/OfficeJet output isn't deterministic run to run.
