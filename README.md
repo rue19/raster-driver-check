@@ -48,7 +48,8 @@ libcups builds: v2.4.20 (baseline), v2.4.21, 2.4.x at 2f75b79e6 (with the
 | Driver | Reads per call | 2.4.21 | 2.4.x / master |
 |---|---|---|---|
 | epson-escpr-wrapper (ESC/P-R 1.7.17, 5 models) | multi-line | **broken**: 226 B empty job instead of 308,728 B | identical to 2.4.20 |
-| rastertogutenprint 5.3.4 and 5.3.5, default `StpiShrinkOutput=Shrink` | 1 line | identical | identical |
+| rastertogutenprint 5.3.4 and 5.3.5, default `StpiShrinkOutput=Shrink`, Letter | 1 line | identical | identical |
+| rastertogutenprint 5.3.4 and 5.3.5, default `StpiShrinkOutput=Shrink`, A4 | partial lines | **broken** | **still broken** |
 | rastertogutenprint 5.3.4 and 5.3.5, `Crop` or `Expand` | partial lines | **broken**: Canon ~8x smaller, Epson ~4x larger | **still broken** |
 | rastertogutenprint 5.3.5 + whole-line patch, any setting | 1 line | identical to unpatched on 2.4.20 | identical to unpatched on 2.4.20 |
 | hpcups, hpcupsfax, hpcdmfax, c2esp, c2espC, rastertobrlaser, rastertoqpdl, raster2dymolm/lw, rastertoepson, rastertohp, rastertolabel, rastertopclx | 1 line | identical | identical |
@@ -64,3 +65,27 @@ build (`VARIANTS="deb deb-patched" gutenprint/run.sh`).
 Full tables: `work/results.md`, `work/gutenprint-crop.txt`.
 Not covered: `rastertoescpx`, `rastertoptch`, `rastertopwg` (no PPD found);
 hpcups DeskJet/OfficeJet output isn't deterministic run to run.
+
+## Gutenprint and A4 (2026-12-26)
+
+The first version of this page said that Gutenprint's default settings are
+not affected. That is wrong: I only tested Letter.
+
+`rastertogutenprint` rounds the page width down. For A4 at 600 dpi it uses
+4958 pixels, but the raster has 4961, so the end of each line is read
+separately. libcups 2.4.21 and later doesn't support that. Which paper sizes
+are affected depends on the rounding. With default settings, on Epson L1300
+and Canon MG5300, 76 of 194 sizes have different widths and all of them break.
+The other 118 are identical.
+
+`gutenprint/a4.sh` prints A4 with default settings on one printer of each
+Gutenprint 5.3.4 model (`gutenprint/models.txt`). libcups is 2.4.20 and master
+at 4c9379559:
+
+| | Models |
+|---|---|
+| Have A4 | 386 of 510 |
+| Broken on master | 380 (all where the widths differ) |
+| Patched driver on master, identical to unpatched on 2.4.20 | 386 |
+
+Results for each model: `gutenprint/a4-results.txt`.

@@ -1,0 +1,511 @@
+# family|driver|raster width|driver width|stock driver, master vs 2.4.20|patched driver, master vs stock on 2.4.20
+canon|bjc-1000|5753|5750|differs (559177 B -> 284971 B)|same
+canon|bjc-2000|2876|2875|differs (302548 B -> 89611 B)|same
+canon|bjc-210|5753|5750|differs (559165 B -> 284959 B)|same
+canon|bjc-2100|2876|2875|differs (297517 B -> 89502 B)|same
+canon|bjc-240|5753|5750|differs (559165 B -> 284959 B)|same
+canon|bjc-250|5753|5750|differs (559165 B -> 284959 B)|same
+canon|bjc-30|5753|5750|differs (259779 B -> 114031 B)|same
+canon|bjc-3000|5753|5750|differs (1167810 B -> 229174 B)|same
+canon|bjc-4000|2876|2875|differs (297857 B -> 89611 B)|same
+canon|bjc-450i|4961|4958|differs (823366 B -> 117515 B)|same
+canon|bjc-4550|5753|5750|differs (483308 B -> 114032 B)|same
+canon|bjc-455i|4961|4958|differs (823375 B -> 117524 B)|same
+canon|bjc-50|5753|5750|differs (557565 B -> 114031 B)|same
+canon|bjc-50i|4961|4958|differs (823366 B -> 117515 B)|same
+canon|bjc-5100|5753|5750|differs (1171702 B -> 227979 B)|same
+canon|bjc-5500|2876|2875|differs (378805 B -> 89611 B)|same
+canon|bjc-550i|4961|4958|differs (823427 B -> 117576 B)|same
+canon|bjc-560i|4961|4958|differs (757444 B -> 117584 B)|same
+canon|bjc-6000|5753|5750|differs (921432 B -> 227791 B)|same
+canon|bjc-6100|5753|5750|differs (1171751 B -> 228028 B)|same
+canon|bjc-6100i|4961|4958|differs (757380 B -> 117520 B)|same
+canon|bjc-6200|5753|5750|differs (923317 B -> 228066 B)|same
+canon|bjc-6500|5753|5750|differs (921432 B -> 229191 B)|same
+canon|bjc-7000|4794|4791|differs (822636 B -> 176448 B)|same
+canon|bjc-7100|4794|4791|differs (866312 B -> 176418 B)|same
+canon|bjc-80i|4961|4958|differs (823373 B -> 117522 B)|same
+canon|bjc-8200|4794|4791|differs (866404 B -> 176510 B)|same
+canon|bjc-85|5753|5750|differs (440742 B -> 113891 B)|same
+canon|bjc-8500|4794|4791|differs (866312 B -> 176418 B)|same
+canon|bjc-850i|4961|4958|differs (757436 B -> 117576 B)|same
+canon|bjc-860i|4961|4958|differs (757466 B -> 117606 B)|same
+canon|bjc-900PD|4961|4958|differs (997759 B -> 185531 B)|same
+canon|bjc-9100i|4961|4958|differs (1205799 B -> 226322 B)|same
+canon|bjc-950i|4961|4958|differs (1438166 B -> 226322 B)|same
+canon|bjc-960i|4961|4958|differs (1438196 B -> 226352 B)|same
+canon|bjc-9900i|4961|4958|differs (1438188 B -> 226344 B)|same
+canon|bjc-990i|4961|4958|differs (1438189 B -> 226345 B)|same
+canon|bjc-E3100-series|4961|4958|differs (812543 B -> 127096 B)|same
+canon|bjc-E400-series|4794|4791|differs (853419 B -> 122331 B)|same
+canon|bjc-E460-series|4794|4791|differs (855745 B -> 127090 B)|same
+canon|bjc-E480-series|4961|4958|differs (952052 B -> 415624 B)|same
+canon|bjc-E500-series|4961|4958|differs (881997 B -> 195162 B)|same
+canon|bjc-E510-series|4961|4958|differs (882000 B -> 195165 B)|same
+canon|bjc-E560-series|4961|4958|differs (882006 B -> 195171 B)|same
+canon|bjc-E600-series|4961|4958|differs (881999 B -> 195164 B)|same
+canon|bjc-E610-series|4961|4958|differs (882006 B -> 195171 B)|same
+canon|bjc-G1000-series|4961|4958|differs (812512 B -> 127065 B)|same
+canon|bjc-G4000-series|4961|4958|differs (812581 B -> 127134 B)|same
+canon|bjc-MB2000-series|4794|4791|differs (944580 B -> 159214 B)|same
+canon|bjc-MB2100-series|4794|4791|differs (1046250 B -> 186420 B)|same
+canon|bjc-MB2300-series|4794|4791|differs (944580 B -> 159214 B)|same
+canon|bjc-MB2700-series|4794|4791|differs (1046250 B -> 186420 B)|same
+canon|bjc-MG2100-series|4961|4958|differs (1694886 B -> 195162 B)|same
+canon|bjc-MG2200-series|4961|4958|differs (1694889 B -> 195165 B)|same
+canon|bjc-MG2400-series|4794|4791|differs (1510689 B -> 127091 B)|same
+canon|bjc-MG2900-series|4794|4791|differs (1510688 B -> 127090 B)|same
+canon|bjc-MG3000-series|4794|4791|differs (855745 B -> 127090 B)|same
+canon|bjc-MG3100-series|4961|4958|differs (1694886 B -> 195162 B)|same
+canon|bjc-MG3200-series|4961|4958|differs (1694889 B -> 195165 B)|same
+canon|bjc-MG3500-series|4961|4958|differs (1694958 B -> 195234 B)|same
+canon|bjc-MG3600-series|4961|4958|differs (1694964 B -> 195240 B)|same
+canon|bjc-MG5100-series|4961|4958|differs (1306872 B -> 118482 B)|same
+canon|bjc-MG5200-series|4961|4958|differs (1306872 B -> 118482 B)|same
+canon|bjc-MG5300-series|4961|4958|differs (1306816 B -> 118426 B)|same
+canon|bjc-MG5400-series|4961|4958|differs (1491462 B -> 159235 B)|same
+canon|bjc-MG5500-series|4961|4958|differs (1491525 B -> 159298 B)|same
+canon|bjc-MG5600-series|4961|4958|differs (1491531 B -> 159304 B)|same
+canon|bjc-MG5700-series|4961|4958|differs (1491537 B -> 159310 B)|same
+canon|bjc-MG6100-series|4961|4958|differs (1306929 B -> 118539 B)|same
+canon|bjc-MG6200-series|4961|4958|differs (1306867 B -> 118477 B)|same
+canon|bjc-MG6300-series|4961|4958|differs (1491513 B -> 159286 B)|same
+canon|bjc-MG6500-series|4961|4958|differs (1491576 B -> 159349 B)|same
+canon|bjc-MG6700-series|4961|4958|differs (1491576 B -> 159349 B)|same
+canon|bjc-MG6900-series|4961|4958|differs (1826060 B -> 186558 B)|same
+canon|bjc-MG7500-series|4961|4958|differs (1491576 B -> 159349 B)|same
+canon|bjc-MG8100-series|4961|4958|differs (1306929 B -> 118539 B)|same
+canon|bjc-MG8200-series|4961|4958|differs (1306867 B -> 118477 B)|same
+canon|bjc-MP140-series|4961|4958|differs (803087 B -> 117544 B)|same
+canon|bjc-MP190-series|4961|4958|differs (803087 B -> 117544 B)|same
+canon|bjc-MP210-series|4961|4958|differs (803087 B -> 117544 B)|same
+canon|bjc-MP230-series|4961|4958|differs (812532 B -> 127085 B)|same
+canon|bjc-MP240-series|4961|4958|differs (811640 B -> 126193 B)|same
+canon|bjc-MP250-series|4961|4958|differs (812585 B -> 127138 B)|same
+canon|bjc-MP270-series|4961|4958|differs (812585 B -> 127138 B)|same
+canon|bjc-MP280-series|4961|4958|differs (812585 B -> 127138 B)|same
+canon|bjc-MP360-series|4961|4958|differs (803065 B -> 117522 B)|same
+canon|bjc-MP450-series|4961|4958|differs (803087 B -> 117544 B)|same
+canon|bjc-MP470-series|4961|4958|differs (803087 B -> 117544 B)|same
+canon|bjc-MP480-series|4961|4958|differs (811640 B -> 126193 B)|same
+canon|bjc-MP490-series|4961|4958|differs (812585 B -> 127138 B)|same
+canon|bjc-MP510-series|4961|4958|differs (757423 B -> 117563 B)|same
+canon|bjc-MP520-series|4961|4958|differs (757424 B -> 117564 B)|same
+canon|bjc-MP530-series|4961|4958|differs (757493 B -> 117633 B)|same
+canon|bjc-MP540-series|4961|4958|differs (757403 B -> 117543 B)|same
+canon|bjc-MP550-series|4961|4958|differs (758348 B -> 118488 B)|same
+canon|bjc-MP560-series|4961|4958|differs (758348 B -> 118488 B)|same
+canon|bjc-MP600-series|4961|4958|differs (757493 B -> 117633 B)|same
+canon|bjc-MP610-series|4961|4958|differs (757463 B -> 117603 B)|same
+canon|bjc-MP620-series|4961|4958|differs (757403 B -> 117543 B)|same
+canon|bjc-MP630-series|4961|4958|differs (757463 B -> 117603 B)|same
+canon|bjc-MP640-series|4961|4958|differs (758408 B -> 118548 B)|same
+canon|bjc-MP700-series|4961|4958|differs (757436 B -> 117576 B)|same
+canon|bjc-MP710-series|4961|4958|differs (757383 B -> 117523 B)|same
+canon|bjc-MP750-series|4961|4958|differs (757389 B -> 117529 B)|same
+canon|bjc-MP800-series|4961|4958|differs (757493 B -> 117633 B)|same
+canon|bjc-MP810-series|4961|4958|differs (757463 B -> 117603 B)|same
+canon|bjc-MP830-series|4961|4958|differs (757491 B -> 117631 B)|same
+canon|bjc-MP900-series|4961|4958|differs (1438174 B -> 226330 B)|same
+canon|bjc-MP950-series|4961|4958|differs (930670 B -> 117621 B)|same
+canon|bjc-MP960-series|4961|4958|differs (930670 B -> 117621 B)|same
+canon|bjc-MP970-series|4961|4958|differs (930670 B -> 117621 B)|same
+canon|bjc-MP980-series|4961|4958|differs (757472 B -> 117612 B)|same
+canon|bjc-MP990-series|4961|4958|differs (758459 B -> 118599 B)|same
+canon|bjc-MULTIPASS-MP493|4961|4958|differs (812585 B -> 127138 B)|same
+canon|bjc-MULTIPASS-MP495|4961|4958|differs (812585 B -> 127138 B)|same
+canon|bjc-MX300-series|4961|4958|differs (803087 B -> 117544 B)|same
+canon|bjc-MX320-series|4961|4958|differs (811640 B -> 126193 B)|same
+canon|bjc-MX340-series|4961|4958|differs (812585 B -> 127138 B)|same
+canon|bjc-MX360-series|4961|4958|differs (812585 B -> 127138 B)|same
+canon|bjc-MX370-series|4961|4958|differs (881999 B -> 195164 B)|same
+canon|bjc-MX390-series|4961|4958|differs (882006 B -> 195171 B)|same
+canon|bjc-MX420-series|4961|4958|differs (812585 B -> 127138 B)|same
+canon|bjc-MX470-series|4961|4958|differs (882069 B -> 195234 B)|same
+canon|bjc-MX490-series|4961|4958|differs (952052 B -> 415624 B)|same
+canon|bjc-MX510-series|4961|4958|differs (881999 B -> 195164 B)|same
+canon|bjc-MX520-series|4961|4958|differs (882006 B -> 195171 B)|same
+canon|bjc-MX530-series|4961|4958|differs (882069 B -> 195234 B)|same
+canon|bjc-MX700-series|4961|4958|differs (757424 B -> 117564 B)|same
+canon|bjc-MX710-series|4961|4958|differs (758288 B -> 118428 B)|same
+canon|bjc-MX720-series|4961|4958|differs (808911 B -> 159235 B)|same
+canon|bjc-MX7600-series|4961|4958|differs (757463 B -> 117603 B)|same
+canon|bjc-MX850-series|4961|4958|differs (757463 B -> 117603 B)|same
+canon|bjc-MX860-series|4961|4958|differs (757463 B -> 117603 B)|same
+canon|bjc-MX870-series|4961|4958|differs (758348 B -> 118488 B)|same
+canon|bjc-MX880-series|4961|4958|differs (758342 B -> 118482 B)|same
+canon|bjc-MX920-series|4961|4958|differs (808911 B -> 159235 B)|same
+canon|bjc-PIXMA-P200|4961|4958|differs (812538 B -> 127091 B)|same
+canon|bjc-PIXMA-iP3000|4961|4958|differs (757449 B -> 117589 B)|same
+canon|bjc-PIXMA-iP3100|4961|4958|differs (757449 B -> 117589 B)|same
+canon|bjc-PIXMA-iP4100|4961|4958|differs (757449 B -> 117589 B)|same
+canon|bjc-PIXMA-iP5000|4961|4958|differs (757449 B -> 117589 B)|same
+canon|bjc-PIXMA-iP5300|4961|4958|differs (757463 B -> 117603 B)|same
+canon|bjc-PIXMA-iP6000D|4961|4958|differs (997817 B -> 185589 B)|same
+canon|bjc-PIXMA-iP6100D|4961|4958|differs (997817 B -> 185589 B)|same
+canon|bjc-PIXMA-iP6210D|4961|4958|differs (1159594 B -> 307944 B)|same
+canon|bjc-PIXMA-iP7100|4961|4958|differs (1438248 B -> 226404 B)|same
+canon|bjc-PIXMA-iP7500|4961|4958|differs (930670 B -> 117621 B)|same
+canon|bjc-PIXMA-iP8100|4961|4958|differs (1438248 B -> 226404 B)|same
+canon|bjc-PIXMA-iP8500|4961|4958|differs (1438246 B -> 226402 B)|same
+canon|bjc-PIXMA-iP8600|4961|4958|differs (1438248 B -> 226404 B)|same
+canon|bjc-PIXMA-iP9910|4961|4958|differs (1439127 B -> 227283 B)|same
+canon|bjc-PIXMA-iX4000|4961|4958|differs (804948 B -> 117564 B)|same
+canon|bjc-PIXMA-mini220|no A4
+canon|bjc-PIXMA-mini320|no A4
+canon|bjc-PIXUS-MP55|4961|4958|differs (757436 B -> 117576 B)|same
+canon|bjc-Pro9000-series|4961|4958|differs (1438188 B -> 226344 B)|same
+canon|bjc-Pro9000mk2-series|4961|4958|differs (1438188 B -> 226344 B)|same
+canon|bjc-Pro9500-series|4961|4958|differs (1438188 B -> 226344 B)|same
+canon|bjc-Pro9500mk2-series|4961|4958|differs (599484 B -> 117544 B)|same
+canon|bjc-SELPHY-DS700|no A4
+canon|bjc-SELPHY-DS810|no A4
+canon|bjc-SmartBase-MPC400|4961|4958|differs (757380 B -> 117520 B)|same
+canon|bjc-TS5000-series|4961|4958|differs (808980 B -> 159304 B)|same
+canon|bjc-TS6000-series|4961|4958|differs (808986 B -> 159310 B)|same
+canon|bjc-TS8000-series|4961|4958|differs (942191 B -> 186504 B)|same
+canon|bjc-iB4000-series|4794|4791|differs (944580 B -> 159214 B)|same
+canon|bjc-iB4100-series|4794|4791|differs (1046250 B -> 186420 B)|same
+canon|bjc-iP110-series|4961|4958|differs (758359 B -> 118499 B)|same
+canon|bjc-iP2000-series|4961|4958|differs (803065 B -> 117522 B)|same
+canon|bjc-iP2700-series|4961|4958|differs (812585 B -> 127138 B)|same
+canon|bjc-iP2800-series|4794|4791|differs (855746 B -> 127091 B)|same
+canon|bjc-iP3300-series|4961|4958|differs (757423 B -> 117563 B)|same
+canon|bjc-iP3500-series|4961|4958|differs (757423 B -> 117563 B)|same
+canon|bjc-iP3600-series|4961|4958|differs (757403 B -> 117543 B)|same
+canon|bjc-iP4000|4961|4958|differs (757510 B -> 117650 B)|same
+canon|bjc-iP4200-series|4961|4958|differs (875052 B -> 117633 B)|same
+canon|bjc-iP4300-series|4961|4958|differs (1292130 B -> 117633 B)|same
+canon|bjc-iP4500-series|4961|4958|differs (1305993 B -> 117603 B)|same
+canon|bjc-iP4600-series|4961|4958|differs (1305993 B -> 117603 B)|same
+canon|bjc-iP4700-series|4961|4958|differs (1306938 B -> 118548 B)|same
+canon|bjc-iP4800-series|4961|4958|differs (1306878 B -> 118488 B)|same
+canon|bjc-iP4900-series|4961|4958|differs (1306816 B -> 118426 B)|same
+canon|bjc-iP6600D-series|4961|4958|differs (997849 B -> 185621 B)|same
+canon|bjc-iP6700-series|4961|4958|differs (997849 B -> 185621 B)|same
+canon|bjc-iP7200-series|4961|4958|differs (808911 B -> 159235 B)|same
+canon|bjc-iP8700-series|4961|4958|differs (809025 B -> 159349 B)|same
+canon|bjc-iP90-series|4961|4958|differs (803134 B -> 117591 B)|same
+canon|bjc-iX5000-series|4961|4958|differs (804948 B -> 117564 B)|same
+canon|bjc-iX6500-series|4961|4958|differs (805866 B -> 118482 B)|same
+canon|bjc-iX6700-series|4961|4958|differs (875566 B -> 159298 B)|same
+canon|bjc-iX7000-series|4961|4958|differs (805932 B -> 118548 B)|same
+canon|bjc-s200|5753|5750|differs (928053 B -> 231211 B)|same
+canon|bjc-s300|4794|4791|differs (867769 B -> 117515 B)|same
+canon|bjc-s330|4794|4791|differs (867769 B -> 117515 B)|same
+canon|bjc-s500|4794|4791|differs (867736 B -> 117482 B)|same
+canon|bjc-s520|4794|4791|differs (867774 B -> 117520 B)|same
+canon|bjc-s600|4794|4791|differs (822419 B -> 117482 B)|same
+canon|bjc-s750|4794|4791|differs (822513 B -> 117576 B)|same
+canon|bjc-s800|4794|4791|differs (1304445 B -> 226282 B)|same
+canon|bjc-s820|4794|4791|differs (1304546 B -> 226383 B)|same
+canon|bjc-s830|4794|4791|differs (1304478 B -> 226315 B)|same
+canon|bjc-s900|4794|4791|differs (1304485 B -> 226322 B)|same
+canon|bjc-s9000|4794|4791|differs (1304485 B -> 226322 B)|same
+dpl|datamax_oneil_E4204B|no A4
+dpl|datamax_oneil_E4205A|no A4
+dpl|datamax_oneil_E4206L|no A4
+dpl|datamax_oneil_E4206P|no A4
+dpl|datamax_oneil_E4304B|no A4
+dpl|datamax_oneil_E4305A|no A4
+dpl|datamax_oneil_E4305L|no A4
+dpl|datamax_oneil_E4305P|no A4
+dpl|datamax_oneil_H4212|no A4
+dpl|datamax_oneil_H4212X|no A4
+dpl|datamax_oneil_H4310|no A4
+dpl|datamax_oneil_H4310X|no A4
+dpl|datamax_oneil_H4408|no A4
+dpl|datamax_oneil_H4606|no A4
+dpl|datamax_oneil_H4606X|no A4
+dpl|datamax_oneil_H6210|no A4
+dpl|datamax_oneil_H6210X|no A4
+dpl|datamax_oneil_H6212|no A4
+dpl|datamax_oneil_H6212X|no A4
+dpl|datamax_oneil_H6308|no A4
+dpl|datamax_oneil_H6310X|no A4
+dpl|datamax_oneil_H8308|no A4
+dpl|datamax_oneil_H8308X|no A4
+dpl|datamax_oneil_I4212e|no A4
+dpl|datamax_oneil_I4310e|no A4
+dpl|datamax_oneil_I4606e|no A4
+dpl|datamax_oneil_RL3e|no A4
+dpl|datamax_oneil_RL4e|no A4
+dpl|honeywell_rp2|no A4
+dpl|honeywell_rp4|no A4
+dyesub|canon-cp10|no A4
+dyesub|canon-cp100|no A4
+dyesub|canon-cp220|no A4
+dyesub|canon-cp790|no A4
+dyesub|canon-cp800|no A4
+dyesub|canon-cp820|no A4
+dyesub|canon-cp900|no A4
+dyesub|canon-es1|no A4
+dyesub|canon-es2|no A4
+dyesub|canon-es3|no A4
+dyesub|canon-es40|no A4
+dyesub|ciaat-brava-21|no A4
+dyesub|citizen-cw-01|no A4
+dyesub|citizen-cw-02|no A4
+dyesub|citizen-cx-02|no A4
+dyesub|citizen-cx-02w|2448|2448|same|same
+dyesub|citizen-cx-w|no A4
+dyesub|citizen-cy|no A4
+dyesub|citizen-cz-01|no A4
+dyesub|dnp-ds80dx|no A4
+dyesub|dnp-sl10|no A4
+dyesub|dnp-sl20|no A4
+dyesub|fujifilm-ask-2000|no A4
+dyesub|fujifilm-ask-300|no A4
+dyesub|fujifilm-ask-4000|no A4
+dyesub|fujifilm-cx400|no A4
+dyesub|fujifilm-cx550|no A4
+dyesub|fujifilm-nx500|no A4
+dyesub|hiti-p510k|no A4
+dyesub|hiti-p520l|no A4
+dyesub|hiti-p720l|no A4
+dyesub|kodak-1400|2407|2407|same|same
+dyesub|kodak-305|no A4
+dyesub|kodak-605|no A4
+dyesub|kodak-6800|no A4
+dyesub|kodak-6850|no A4
+dyesub|kodak-6900|no A4
+dyesub|kodak-7000|no A4
+dyesub|kodak-7015|no A4
+dyesub|kodak-805|no A4
+dyesub|kodak-8500|no A4
+dyesub|kodak-8800|no A4
+dyesub|kodak-8810|2464|2464|same|same
+dyesub|kodak-g600-dock|no A4
+dyesub|magicard-rio-2e|no A4
+dyesub|magicard-tango-2e|no A4
+dyesub|mitsubishi-3020d|2512|2508|differs (23581056 B -> 23581056 B)|same
+dyesub|mitsubishi-3020da|2512|2508|differs (23580456 B -> 23580456 B)|same
+dyesub|mitsubishi-9500dw|no A4
+dyesub|mitsubishi-9550d|no A4
+dyesub|mitsubishi-9550dw-s|no A4
+dyesub|mitsubishi-9600dw|no A4
+dyesub|mitsubishi-9800d|no A4
+dyesub|mitsubishi-9810d|no A4
+dyesub|mitsubishi-cp30dw|no A4
+dyesub|mitsubishi-cpm1|no A4
+dyesub|mitsubishi-d707dw|no A4
+dyesub|mitsubishi-d70dw|no A4
+dyesub|mitsubishi-d80dw|no A4
+dyesub|mitsubishi-d90dw|no A4
+dyesub|mitsubishi-k60dw|no A4
+dyesub|mitsubishi-p93d|no A4
+dyesub|mitsubishi-p95d|no A4
+dyesub|olympus-p10|no A4
+dyesub|olympus-p200|no A4
+dyesub|olympus-p300|no A4
+dyesub|olympus-p400|2400|2400|same|same
+dyesub|olympus-p440|2508|2508|same|same
+dyesub|olympus-ps100|no A4
+dyesub|shinko-chcs1245|no A4
+dyesub|shinko-chcs2145|no A4
+dyesub|shinko-chcs6145|no A4
+dyesub|shinko-chcs6245|no A4
+dyesub|shinko-chcs9045|no A4
+dyesub|sinfonia-chcs2245|no A4
+dyesub|sony-dppex5|no A4
+dyesub|sony-up971ad|no A4
+dyesub|sony-upd895|no A4
+dyesub|sony-upd897|no A4
+dyesub|sony-upd898|no A4
+dyesub|sony-updp10|no A4
+dyesub|sony-updr100|no A4
+dyesub|sony-updr150|no A4
+dyesub|sony-updr200|no A4
+dyesub|sony-updr80md|2392|2392|same|same
+escp2|escp2|5772|5770|differs (557090 B -> 2897271 B)|same
+escp2|escp2-10000|5772|5770|differs (1416556 B -> 5785007 B)|same
+escp2|escp2-1160|5772|5770|differs (1077652 B -> 6059419 B)|same
+escp2|escp2-11600|5953|5950|differs (1245487 B -> 17825032 B)|same
+escp2|escp2-11800|5953|5950|differs (1714324 B -> 23595304 B)|same
+escp2|escp2-1200|5772|5770|differs (1444564 B -> 5885604 B)|same
+escp2|escp2-1270|5953|5950|differs (1579619 B -> 6054352 B)|same
+escp2|escp2-1280|5953|5950|differs (1554489 B -> 5895838 B)|same
+escp2|escp2-1500|5772|5770|differs (588854 B -> 8848382 B)|same
+escp2|escp2-1520|5783|5780|differs (480584 B -> 2888834 B)|same
+escp2|escp2-2000|5772|5770|differs (1235043 B -> 23996547 B)|same
+escp2|escp2-2100|5953|5950|differs (1443955 B -> 16107469 B)|same
+escp2|escp2-3000|5783|5780|differs (480591 B -> 2888841 B)|same
+escp2|escp2-3800|5953|5950|differs (1676630 B -> 24517605 B)|same
+escp2|escp2-3880|5953|5950|differs (1222625 B -> 193858 B)|same
+escp2|escp2-400|5772|5770|differs (599635 B -> 2956092 B)|same
+escp2|escp2-4000|5953|5950|differs (1245487 B -> 17825032 B)|same
+escp2|escp2-440|5772|5770|differs (529974 B -> 3039025 B)|same
+escp2|escp2-4600|5953|5950|differs (1245487 B -> 17825032 B)|same
+escp2|escp2-480|5772|5770|differs (1062036 B -> 6066225 B)|same
+escp2|escp2-4800|5953|5950|differs (1714324 B -> 23595304 B)|same
+escp2|escp2-4880|5953|5950|differs (1250708 B -> 186585 B)|same
+escp2|escp2-4900|5953|5950|differs (1250708 B -> 186585 B)|same
+escp2|escp2-5000|5772|5770|differs (708475 B -> 2963812 B)|same
+escp2|escp2-5500|5772|5770|differs (686692 B -> 11759086 B)|same
+escp2|escp2-580|5772|5770|differs (1062036 B -> 6066225 B)|same
+escp2|escp2-600|5783|5780|differs (481707 B -> 2959297 B)|same
+escp2|escp2-640|5772|5770|differs (533502 B -> 3038302 B)|same
+escp2|escp2-660|5772|5770|differs (534545 B -> 3005284 B)|same
+escp2|escp2-670|5772|5770|differs (1195568 B -> 5887587 B)|same
+escp2|escp2-700|5772|5770|differs (713298 B -> 2964627 B)|same
+escp2|escp2-7000|5772|5770|differs (750728 B -> 2968081 B)|same
+escp2|escp2-720|5772|5770|differs (1439926 B -> 5887576 B)|same
+escp2|escp2-740|5772|5770|differs (1199366 B -> 5885555 B)|same
+escp2|escp2-750|5772|5770|differs (1444542 B -> 5885582 B)|same
+escp2|escp2-7500|5772|5770|differs (686692 B -> 11759086 B)|same
+escp2|escp2-760|5772|5770|differs (1077652 B -> 6059419 B)|same
+escp2|escp2-7600|5953|5950|differs (1245487 B -> 17825032 B)|same
+escp2|escp2-7700|5953|5950|differs (834167 B -> 186585 B)|same
+escp2|escp2-780|5953|5950|differs (1554467 B -> 5895816 B)|same
+escp2|escp2-7800|5953|5950|differs (1714324 B -> 23595304 B)|same
+escp2|escp2-785|5953|5950|differs (1554489 B -> 5895838 B)|same
+escp2|escp2-7900|5953|5950|differs (1250708 B -> 186585 B)|same
+escp2|escp2-800|5783|5780|differs (480524 B -> 2888774 B)|same
+escp2|escp2-810|5953|5950|differs (1554467 B -> 5895816 B)|same
+escp2|escp2-825|5953|5950|differs (1554467 B -> 5895816 B)|same
+escp2|escp2-850|5772|5770|differs (480232 B -> 2884910 B)|same
+escp2|escp2-870|5953|5950|differs (1579619 B -> 6054352 B)|same
+escp2|escp2-900|5772|5770|differs (867055 B -> 165308 B)|same
+escp2|escp2-9000|5772|5770|differs (750728 B -> 2968081 B)|same
+escp2|escp2-925|5953|5950|differs (1554489 B -> 5895838 B)|same
+escp2|escp2-950|5953|5950|differs (1301243 B -> 5895429 B)|same
+escp2|escp2-9500|5772|5770|differs (686692 B -> 11759086 B)|same
+escp2|escp2-9600|5953|5950|differs (1245487 B -> 17825032 B)|same
+escp2|escp2-9700|5953|5950|differs (834167 B -> 186585 B)|same
+escp2|escp2-980|5772|5770|differs (867059 B -> 163404 B)|same
+escp2|escp2-9800|5953|5950|differs (1714324 B -> 23595304 B)|same
+escp2|escp2-9900|5953|5950|differs (1250708 B -> 186585 B)|same
+escp2|escp2-artisan1430|5953|5950|differs (1116577 B -> 6019606 B)|same
+escp2|escp2-artisan50|5953|5950|differs (3945143 B -> 8547795 B)|same
+escp2|escp2-artisan700|5953|5950|differs (3929139 B -> 8544500 B)|same
+escp2|escp2-b300|5772|5770|differs (1191620 B -> 118702 B)|same
+escp2|escp2-c110|5953|5950|differs (1317979 B -> 124642 B)|same
+escp2|escp2-c20|5772|5770|differs (1062036 B -> 6066225 B)|same
+escp2|escp2-c40|5772|5770|differs (1062036 B -> 6066225 B)|same
+escp2|escp2-c50|5772|5770|differs (1018989 B -> 6053273 B)|same
+escp2|escp2-c60|5772|5770|differs (901585 B -> 4070841 B)|same
+escp2|escp2-c61|5772|5770|differs (901585 B -> 4070841 B)|same
+escp2|escp2-c63|5953|5950|differs (1174689 B -> 5880495 B)|same
+escp2|escp2-c65|5953|5950|differs (1367935 B -> 6065131 B)|same
+escp2|escp2-c70|5772|5770|differs (1210388 B -> 5937548 B)|same
+escp2|escp2-c82|5772|5770|differs (1214092 B -> 5939035 B)|same
+escp2|escp2-c83|5953|5950|differs (1179502 B -> 5875928 B)|same
+escp2|escp2-c85|5953|5950|differs (1179502 B -> 5875928 B)|same
+escp2|escp2-cx3500|5953|5950|differs (1033848 B -> 123459 B)|same
+escp2|escp2-cx3700|5953|5950|differs (1380925 B -> 6130670 B)|same
+escp2|escp2-cx4100|5953|5950|differs (1308987 B -> 123075 B)|same
+escp2|escp2-cx6300|5953|5950|differs (1208189 B -> 5875928 B)|same
+escp2|escp2-et2550|5953|5950|differs (1208189 B -> 5875928 B)|same
+escp2|escp2-ex|5772|5770|differs (713298 B -> 2964620 B)|same
+escp2|escp2-ex3|5772|5770|differs (1439926 B -> 5887576 B)|same
+escp2|escp2-l1300|5953|5950|differs (1317979 B -> 124642 B)|same
+escp2|escp2-l1800|5953|5950|differs (3994027 B -> 470481 B)|same
+escp2|escp2-l310|5953|5950|differs (1208189 B -> 5875928 B)|same
+escp2|escp2-nx200|5953|5950|differs (1313063 B -> 121133 B)|same
+escp2|escp2-of-b40w|5953|5950|differs (1293774 B -> 122504 B)|same
+escp2|escp2-of-b42wd|5953|5950|differs (1293774 B -> 122336 B)|same
+escp2|escp2-of-bx300f|5953|5950|differs (1227082 B -> 129225 B)|same
+escp2|escp2-p20000-s|5953|5950|differs (1250708 B -> 186585 B)|same
+escp2|escp2-p600-s|5953|5950|differs (1348225 B -> 120753 B)|same
+escp2|escp2-p6000-s|5953|5950|differs (1250708 B -> 186585 B)|same
+escp2|escp2-p7000-s|5953|5950|differs (1250708 B -> 186585 B)|same
+escp2|escp2-p7000c|5953|5950|differs (1201258 B -> 186585 B)|same
+escp2|escp2-p800-s|5953|5950|differs (1373226 B -> 122517 B)|same
+escp2|escp2-p8000-s|5953|5950|differs (1250708 B -> 186585 B)|same
+escp2|escp2-p9000-s|5953|5950|differs (1250708 B -> 186585 B)|same
+escp2|escp2-p9000c|5953|5950|differs (1201258 B -> 186585 B)|same
+escp2|escp2-ph900|5953|5950|differs (1554496 B -> 5895845 B)|same
+escp2|escp2-photo|5772|5770|differs (713298 B -> 2964627 B)|same
+escp2|escp2-picmate|no A4
+escp2|escp2-picmatedash|no A4
+escp2|escp2-pm930c|5953|5950|differs (1467121 B -> 6020336 B)|same
+escp2|escp2-pm950c|5953|5950|differs (1357763 B -> 5895422 B)|same
+escp2|escp2-pm970c|5953|5950|differs (1073051 B -> 3101889 B)|same
+escp2|escp2-pma650|5953|5950|differs (1411752 B -> 6126434 B)|same
+escp2|escp2-pma750|5953|5950|differs (1157385 B -> 126277 B)|same
+escp2|escp2-pma890|5953|5950|differs (1433601 B -> 5318499 B)|same
+escp2|escp2-pmd600|5953|5950|differs (1295430 B -> 6048473 B)|same
+escp2|escp2-pmg800|5953|5950|differs (1346744 B -> 20785213 B)|same
+escp2|escp2-pro|5772|5770|differs (557636 B -> 2896956 B)|same
+escp2|escp2-pro-xl|5772|5770|differs (557636 B -> 2896956 B)|same
+escp2|escp2-px1001|5953|5950|differs (1317986 B -> 124649 B)|same
+escp2|escp2-r1800|5953|5950|differs (1346743 B -> 20785212 B)|same
+escp2|escp2-r200|5953|5950|differs (1613428 B -> 6048473 B)|same
+escp2|escp2-r220|5953|5950|differs (1613428 B -> 6048473 B)|same
+escp2|escp2-r240|5953|5950|differs (1295430 B -> 6048473 B)|same
+escp2|escp2-r2400|5953|5950|differs (1798160 B -> 30025563 B)|same
+escp2|escp2-r260|5953|5950|differs (1248364 B -> 6035482 B)|same
+escp2|escp2-r2880|5953|5950|differs (1348219 B -> 120747 B)|same
+escp2|escp2-r800|5953|5950|differs (1346724 B -> 20785193 B)|same
+escp2|escp2-rx700|5953|5950|differs (1432712 B -> 5874851 B)|same
+escp2|escp2-s20|5953|5950|differs (1227083 B -> 129226 B)|same
+escp2|escp2-sl-d700|5953|5950|differs (3209076 B -> 48210700 B)|same
+escp2|escp2-wf7010|5953|5950|differs (1293781 B -> 122343 B)|same
+escp2|escp2-wf7520|5953|5950|differs (1293781 B -> 122343 B)|same
+escp2|escp2-xp100|5953|5950|differs (1216106 B -> 123230 B)|same
+escp2|escp2-xp15000|5953|5950|differs (1176573 B -> 119933 B)|same
+escp2|escp2-xp240|5953|5950|differs (1179502 B -> 5875928 B)|same
+escp2|escp2-xp245|5953|5950|differs (1230626 B -> 124465 B)|same
+escp2|escp2-xp820|5953|5950|differs (1297731 B -> 23230207 B)|same
+escp2|escp2-xp860|5953|5950|differs (3814768 B -> 467074 B)|same
+escp2|escp2-xp960|5953|5950|differs (3814768 B -> 467074 B)|same
+lexmark|compaq-ij1200|2480|2479|differs (1017621 B -> 3112905 B)|same
+lexmark|lexmark-z52|2480|2479|differs (666434 B -> 2675289 B)|same
+pcl|brother-dcp-8045d|2330|2329|differs (111711 B -> 44400 B)|same
+pcl|brother-hl-10v|2397|2395|differs (111499 B -> 44400 B)|same
+pcl|brother-hl-2400cen|2330|2329|differs (1811479 B -> 399050 B)|same
+pcl|brother-hl-4040cn|2397|2395|differs (1825616 B -> 412682 B)|same
+pcl|canon-gp_335|2397|2395|differs (111499 B -> 44400 B)|same
+pcl|canon-ir_330s|2397|2395|differs (111499 B -> 44400 B)|same
+pcl|canon-lbp-430|2397|2395|differs (111499 B -> 44400 B)|same
+pcl|canon-lbp-5360|2397|2395|differs (1825616 B -> 412682 B)|same
+pcl|datamax_oneil_H8308p|no A4
+pcl|datamax_oneil_p1115|no A4
+pcl|datamax_oneil_p1115s|no A4
+pcl|datamax_oneil_p1120n|no A4
+pcl|datamax_oneil_p1125|no A4
+pcl|datamax_oneil_p1725|no A4
+pcl|datamax_oneil_w1110|no A4
+pcl|hp-bij_2200|2397|2395|differs (296271 B -> 1155303 B)|same
+pcl|hp-cij_cp1700|2397|2395|differs (296271 B -> 1155303 B)|same
+pcl|hp-clj_5|2330|2329|differs (1811479 B -> 399050 B)|same
+pcl|hp-desnj_750c_plus|2355|2354|differs (295977 B -> 1107246 B)|same
+pcl|hp-desnj_cp_cad|2397|2395|differs (296648 B -> 1175305 B)|same
+pcl|hp-dj_420c|2397|2395|differs (278527 B -> 3125512 B)|same
+pcl|hp-lj_2p_plus|2397|2395|differs (138490 B -> 44400 B)|same
+pcl|kyocera-fs-6500plus|2330|2329|differs (111711 B -> 44400 B)|same
+pcl|pcl-1100|2397|2395|differs (440199 B -> 2297450 B)|same
+pcl|pcl-1200|2397|2395|differs (278767 B -> 3188183 B)|same
+pcl|pcl-1600|2397|2395|differs (296648 B -> 1175305 B)|same
+pcl|pcl-2000|2397|2395|differs (296800 B -> 1159439 B)|same
+pcl|pcl-340|2393|2391|differs (279009 B -> 3061143 B)|same
+pcl|pcl-400|2397|2395|differs (278532 B -> 3094648 B)|same
+pcl|pcl-4si|2397|2395|differs (111499 B -> 44400 B)|same
+pcl|pcl-4v|2397|2395|differs (111499 B -> 44400 B)|same
+pcl|pcl-500|2397|2395|differs (102989 B -> 1031659 B)|same
+pcl|pcl-501|2397|2395|differs (278532 B -> 3125517 B)|same
+pcl|pcl-550|2397|2395|differs (296276 B -> 1155308 B)|same
+pcl|pcl-5si|2397|2395|differs (111499 B -> 44400 B)|same
+pcl|pcl-600|2397|2395|differs (279059 B -> 3152636 B)|same
+pcl|pcl-810|2397|2395|differs (296800 B -> 1162198 B)|same
+pcl|pcl-apollo-p2100|2397|2395|differs (296800 B -> 1162198 B)|same
+pcl|pcl-apple-4100|2397|2395|differs (296800 B -> 1162198 B)|same
+pcl|pcl-apple-6500|2397|2395|differs (440199 B -> 2297450 B)|same
+pcl|pcl-apple-lw360|2397|2395|differs (1046352 B -> 1046352 B)|same
+pcl|pcl-desnj-230|2355|2354|differs (102795 B -> 951246 B)|same
+pcl|pcl-desnj-250|2355|2354|differs (295361 B -> 1053552 B)|same
+pcl|pcl-desnj-2500|2355|2354|differs (295361 B -> 1053552 B)|same
+pcl|pcl-desnj-3500|2355|2354|differs (295361 B -> 1053552 B)|same
+pcl|pcl-desnj-700|2355|2354|differs (102989 B -> 999726 B)|same
+pcl|pcl-g_4_a4|2330|2329|differs (1019088 B -> 1019088 B)|same
+pcl|pcl-g_4_l|2397|2395|differs (1046352 B -> 1046352 B)|same
+pcl|pcl-g_5_a4|2330|2329|differs (111711 B -> 44400 B)|same
+pcl|pcl-g_5_l|2397|2395|differs (111499 B -> 44400 B)|same
+pcl|pcl-g_6_lf_a4|2330|2329|differs (111711 B -> 44400 B)|same
+pcl|pcl-g_6_tabloid_a4|2330|2329|differs (111711 B -> 44400 B)|same
+pcl|pcl-g_c_lf_a4|2330|2329|differs (1811479 B -> 399050 B)|same
+pcl|pcl-g_c_tabloid_a4|2330|2329|differs (1811479 B -> 399050 B)|same
+ps|ps|no A4
+ps|ps2|no A4
+raw|raw-data-16|no raster
+raw|raw-data-8|no raster
