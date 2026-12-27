@@ -16,7 +16,26 @@ also records how each driver calls `cupsRasterReadPixels()`: one whole line
 per call, several lines, or partial lines. Drivers that only read one whole
 line per call were never affected by #1857.
 
-## Usage
+## Checking a CUPS version
+
+```sh
+docker build -t raster-driver-check .
+./check-release.sh -c ~/cups v2.4.20 origin/2.4.x
+```
+
+This compares driver output with two CUPS revisions and exits with 0 if there
+are no new differences, 1 if the output of some driver changed, and 2 if
+something could not be tested. The report is in `work/release/OLD-NEW/`.
+
+Tests are in `release/cases.txt`. Differences we know about are in
+`release/known.txt`, they don't fail the check. Now it's Gutenprint, which is
+broken with CUPS 2.4.21 and later without the whole-line patch (see below).
+While a test is listed there, a new problem in it is not noticed.
+
+`-p` is for the `page-check` tool, which decodes ESC/P2 pages and saves
+pictures of them. It is not published yet. Without it, only bytes are compared.
+
+## Comparing all versions
 
 ```sh
 docker build -t raster-driver-check .

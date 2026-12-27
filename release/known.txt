@@ -1,0 +1,4 @@
+# Known differences, which don't fail the check: a pattern for the test name
+# (as in the report), then the reason. Remove the line when it's fixed.
+rastertogutenprint.5.3 * PageSize=A4 | needs the Gutenprint whole-line patch, OpenPrinting/cups#1857
+rastertogutenprint.5.3 * PageSize=Letter+StpiShrinkOutput=Crop | needs the Gutenprint whole-line patch, OpenPrinting/cups#1857

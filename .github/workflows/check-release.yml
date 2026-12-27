@@ -1,0 +1,35 @@
+name: Check CUPS branches
+
+on:
+  workflow_dispatch:
+    inputs:
+      old:
+        description: Known good CUPS version
+        default: v2.4.20
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        new: [origin/2.4.x, origin/master]
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone -q https://github.com/OpenPrinting/cups.git ../cups
+      - run: docker build -t raster-driver-check .
+      - name: Compare drivers
+        env:
+          OLD: ${{ inputs.old || 'v2.4.20' }}
+          NEW: ${{ matrix.new }}
+        run: |
+          rc=0
+          ./check-release.sh -c ../cups -j "$(nproc)" "$OLD" "$NEW" || rc=$?
+          cat work/release/*/report.md >> "$GITHUB_STEP_SUMMARY" || true
+          exit $rc
