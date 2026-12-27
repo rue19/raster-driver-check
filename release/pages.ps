@@ -1,0 +1,24 @@
+%!PS
+% Four pages for the "pages" tests. All pages are different, so a missed,
+% extra or moved page, or wrong order, changes the output.
+% VARIANT is for testing the check itself, see release/pages-selftest.sh
+/VARIANT where { pop } { /VARIANT (good) def } ifelse
+/drift VARIANT (drift) eq { 14.17 } { 0 } ifelse def   % 5 mm
+/page { % n position
+  gsave
+  1 sub drift mul 0 translate
+  /n exch def
+  /Helvetica-Bold findfont 260 scalefont setfont
+  80 n 110 mul moveto n 1 string cvs show
+  0 1 7 { /i exch def i 8 div setgray 330 100 i n mul 8 mod 70 mul add 200 50 rectfill } for
+  0 setgray /Helvetica findfont 12 scalefont setfont
+  1 1 n 4 mul { 16 mul 720 exch sub 60 exch moveto (The quick brown fox jumps over the lazy dog) show } for
+  % Marks in corners, to find the position and scale of the page
+  0 setgray 40 40 24 24 rectfill 548 40 24 24 rectfill 40 728 24 24 rectfill 548 728 24 24 rectfill
+  grestore showpage
+} def
+VARIANT (reverse) eq { 4 1 page 3 2 page 2 3 page 1 4 page } {
+VARIANT (missing) eq { 1 1 page 2 2 page 4 3 page } {
+  VARIANT (blank) eq { showpage } if
+  1 1 page 2 2 page 3 3 page 4 4 page
+} ifelse } ifelse

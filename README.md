@@ -32,8 +32,14 @@ Tests are in `release/cases.txt`. Differences we know about are in
 broken with CUPS 2.4.21 and later without the whole-line patch (see below).
 While a test is listed there, a new problem in it is not noticed.
 
+Some tests print four different pages (`release/pages.ps`), also two-sided if
+the driver can, to catch problems which start after the first page.
+
 `-p` is for the `page-check` tool, which decodes ESC/P2 pages and saves
 pictures of them. It is not published yet. Without it, only bytes are compared.
+It checks all pages: their number, order, content and position.
+`release/pages-selftest.sh` runs it on jobs with a missed or extra page, in the
+reverse order, and with each page moved by 5 mm more.
 
 ## Comparing all versions
 

@@ -12,9 +12,10 @@ HERE      = os.path.dirname(os.path.abspath(__file__))
 WORK      = "/w"
 FILTERS   = "/usr/lib/cups/filter"
 TESTPAGE  = "/usr/share/cups/data/default-testpage.pdf"
+PAGES     = "/tmp/pages.pdf"    # Several pages, made from pages.ps
 GUTENPRINT_XML = "/usr/share/gutenprint/5.3/xml"
 
-Test = collections.namedtuple("Test", "name filter ppd options")
+Test = collections.namedtuple("Test", "name filter ppd document options")
 
 
 # hpcups writes the current time to the output
@@ -53,7 +54,9 @@ def load_tests():
         flt, ppd, options = line.split()
         for o in options.split(","):
             name = f"{flt} {re.sub(r'^.*(/model/|//)', '', ppd)} {o}"
-            tests.append(Test(name, flt, ppd, [] if o == "default" else o.split("+")))
+            opts = [] if o == "default" else o.split("+")
+            doc = PAGES if "pages" in opts else TESTPAGE
+            tests.append(Test(name, flt, ppd, doc, [o for o in opts if o != "pages"]))
     return tests
 
 
@@ -110,7 +113,7 @@ def run_test(test, old, new):
 
         opts = [a for o in test.options for a in ("-o", o)]
         with open(f"{tmp}/ras", "wb") as f:
-            subprocess.run(["cupsfilter", "-p", f"{tmp}/ppd", *opts, "-m", "application/vnd.cups-raster", TESTPAGE],
+            subprocess.run(["cupsfilter", "-p", f"{tmp}/ppd", *opts, "-m", "application/vnd.cups-raster", test.document],
                            stdout=f, stderr=subprocess.DEVNULL, timeout=100)
         if not os.path.getsize(f"{tmp}/ras"):
             raise NotTested("can't make the raster")
@@ -160,6 +163,8 @@ def main():
     known = [[s.strip() for s in l.split("|", 1)] for l in lines(f"{HERE}/known.txt")]
     shutil.rmtree("/out/pages", ignore_errors=True)
     os.makedirs("/out/pages")
+    subprocess.run(["gs", "-q", "-dBATCH", "-dNOPAUSE", "-sDEVICE=pdfwrite", "-sPAPERSIZE=letter",
+                    "-o", PAGES, f"{HERE}/pages.ps"], check=True)
     with ThreadPoolExecutor(args.jobs) as pool:
         list(pool.map(compile_drv, sorted({t.ppd.split("/")[0] for t in tests if ".drv/" in t.ppd})))
         results = list(pool.map(lambda t: run_test(t, args.old, args.new), tests))
